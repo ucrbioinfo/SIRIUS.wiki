@@ -26,6 +26,8 @@ To programmatically download the protein sequences of the seven genes provided i
 
 **Note** that by default, SIRIUS takes a minimum of 5 minutes to generate your results unless it finds an optimal solution. This time constraint may be increased or decreased with the `-t` parameter, as described in [advanced settings](https://github.com/ucrbioinfo/SIRIUS/wiki/3.-Tutorial-(Advanced-Settings)).
 
+**Note** that we recommend running SIRIUS on a high-memory HPC due to its computational requirements for longer sequences and higher copy numbers.
+
 ---
 
 Proceed to [basic settings](https://github.com/ucrbioinfo/SIRIUS/wiki/2.-Tutorial-(Basic-Settings)) to discover more.
