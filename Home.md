@@ -24,6 +24,8 @@ SIRIUS does not replace/overwrite your previous results. New outputs will have a
 
 To programmatically download the protein sequences of the seven genes provided in the publication, see and run [download_seq.ipynb](https://github.com/ucrbioinfo/SIRIUS/blob/master/download_seq.ipynb)
 
+Note that by default, SIRIUS takes a minimum of 5 minutes to generate your results. This time constraint may be increased or decreased with the `-t` parameters, as described in [advanced settings](https://github.com/ucrbioinfo/SIRIUS/wiki/3.-Tutorial-(Advanced-Settings)).
+
 ---
 
 Proceed to [basic settings](https://github.com/ucrbioinfo/SIRIUS/wiki/2.-Tutorial-(Basic-Settings)) to discover more.
