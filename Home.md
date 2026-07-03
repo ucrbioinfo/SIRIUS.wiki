@@ -3,7 +3,7 @@ SIRIUS was developed to work with Python 3.10.0+ and the following Linux distros
 
 Install SIRIUS with `pip install sirius-bio` and check everything works `sirius --help`
 
-For a demo run, do `sirius` to run in interactive mode. Press Enter for all prompts to use defaults for all inputs, and check your results under `sirius_output/`.
+For a demo run, after installation, run `sirius` in your terminal for interactive mode. Press Enter for all prompts to use defaults for all inputs, and check your results under `sirius_output/`.
 
 # Splashdown
 Should you wish to uninstall SIRIUS, before uninstalling, run `sirius --purge-cache` (or after uninstall: `rm -rf ~/.cache/sirius`) to remove the cached Python 2.7 environment (which SIRIUS unpacks to use the dependency GeneDiversifier). Then, run `pip uninstall sirius-bio -y`
